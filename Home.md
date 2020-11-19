@@ -16,6 +16,6 @@ There are four scenarios when scheduling the processes to the processors and the
 3. This scenario involves the use of the same memory management strategy from scenario 2, except that the system only has 5MB of memory. 
 If a process arrives but cannot be loaded into memory it should be placed in a separate queue to wait until memory becomes available. Further, if a process requires more memory than the total system memory, then it is rejected.
 
-4. This scenario is a repeat of scenario 3, except now the system only has 1MB
+4. This scenario is a repeat of scenario 3, except now the system only has 1MB.
 
 The total realtime will be kept in nanoseconds for each scenario (when the first process enters until the last process completes).
