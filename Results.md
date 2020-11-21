@@ -10,4 +10,4 @@ The results page will contain results for each scenario and will include:
 
 - Statistics on the 40 processes such as average service time and memory requirements
 
-- The seed values you used when we ran the experiments
+- The seed values we used when we ran the experiments
