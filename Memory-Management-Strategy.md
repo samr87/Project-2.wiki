@@ -2,8 +2,7 @@
 
 ## First Fit Memory Allocation:
 
-First-Fit is a dynamic memory allocation strategy used to address the question of how to handle a process of a particular size when you have holes of varying sizes in the memory. Holes are blocks of memory that have not yet been or are not currently allocated to some process.
-
+     First-Fit is a dynamic memory allocation strategy used to address the question of how to handle a process of a particular size when you have holes of varying sizes in the memory. Holes are blocks of memory that have not yet been or are not currently allocated to some process.
      When a process comes through needing to be assigned to memory, the system then searches through the blocks of memory to find a hole big enough to fit the process into. This is where Memory Management Strategies (MMS) come in. MMSs are different techniques for finding the most optimal way to assign memory to processes.
 
      We’ve chosen to use the First-Fit method of memory allocation for this project. First-fit is exactly what it sounds like: the program starts at the top of the memory and traverses the list of available holes. The first hole it finds that is big enough for the process then gets allocated to that process.
