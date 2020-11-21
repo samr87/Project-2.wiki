@@ -3,4 +3,4 @@ We first allow for the user to enter a seed value which begins the generation of
 
 The following diagram provides the order that the simulator will execute: 
 
-![Image of Compiler](https://github.com/karlydisanto/Project-2/project2.png)
+![Image of Compiler](https://github.com/samr87/Project-2/main/project2.png)
