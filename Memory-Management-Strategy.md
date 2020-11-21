@@ -1,6 +1,6 @@
-#Memory Management Strategy
+# Memory Management Strategy
 
-##First Fit Memory Allocation:
+## First Fit Memory Allocation:
 
 First-Fit is a dynamic memory allocation strategy used to address the question of how to handle a process of a particular size when you have holes of varying sizes in the memory. Holes are blocks of memory that have not yet been or are not currently allocated to some process.
 
