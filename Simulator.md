@@ -8,3 +8,5 @@ As the simulator continues onto the next scenario, we have created our own my_ma
 We chose to implement the memory management strategy First-Fit, which is reflected in our creation of my_malloc(). In order to complete this we passed the array containing the processes' memory along with the number of processes and another array containing the block space that can be allocated. If the memory of the process could fit into the block space then we subtract that amount from the total space available and continue to check if the following process can fit. In the end we output the order of the processes from an array. 
 
 As the scenarios continue on, we have altered the my_malloc() block size to become smaller and smaller based on the scenario specifications. However, this also results in some runaway processes that cannot be allocated in the total block size. 
+
+
