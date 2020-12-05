@@ -8,7 +8,7 @@ There are four processors all 3GHz and 10 MB of memory. We will have to schedule
 
 There are four scenarios when scheduling the processes to the processors and they are outlined below:
 
-1. Let the operating system handle the allocation for the 10MB. This scenario will use malloc() and free() calls to dynamically allocate and deallocate the memory for the processes.
+1. The operating system handles the allocation for the 10MB. This scenario will use malloc() and free() calls to dynamically allocate and deallocate the memory for the processes.
 
 
 2. Implement a memory strategy. We chose to do First-Fit (more information on that strategy on the Memory Management page). We then create functions called my_malloc() and my_free() which allocate and deallocate memory from the contagious 10MB. Therefore, we need to keep track of allocated memory and holes to allocate memory appropriately and efficiently to the processes.
