@@ -5,4 +5,4 @@ The following diagram provides the order that the simulator will execute:
 
 ### IMAGE
 
-![Image of Compiler](https://github.com/samr87/Project-2/project2.png)
+![Image of Compiler](https://github.com/samr87/blob/main/Project-2/>>>>>)
