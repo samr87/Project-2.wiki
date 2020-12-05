@@ -11,4 +11,4 @@ As the scenarios continue on, we have altered the my_malloc() block size to beco
 
 This diagram represents the classes and how they are called. Everything is run from the main project2.cpp. We created separate files for my_malloc() and my_free() which are called in the specific scenarios when necessary.
 
-![Image of Compiler](https://github.com/sam87/Project-2/class_diagram.png)
+![Image of Compiler](https://github.com/samr87/Project-2/blob/main/class_diagram.png)
