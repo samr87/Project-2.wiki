@@ -9,4 +9,6 @@ We chose to implement the memory management strategy First-Fit, which is reflect
 
 As the scenarios continue on, we have altered the my_malloc() block size to become smaller and smaller based on the scenario specifications. However, this also results in some runaway processes that cannot be allocated in the total block size. 
 
+This diagram represents the classes and how they are called. Everything is run from the main project2.cpp. We created separate files for my_malloc() and my_free() which are called in the specific scenarios when necessary.
 
+![Image of Compiler](https://github.com/sam87/Project-2/blob/main/class_diagram.png).png)
